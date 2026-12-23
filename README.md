@@ -183,12 +183,12 @@
 <tr>
 <!-- Left Column: Tall Classic Metrics Card -->
 <td valign="top" width="50%">
-<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+<img src="https://raw.githubusercontent.com/sourabhkbeh/sourabhkbeh/metrics/github-metrics.svg" alt="GitHub Metrics" width="100%" />
 </td>
 <!-- Right Column: Animated Graph + Isometric Calendar -->
 <td valign="top" width="50%">
 <!-- Isometric contribution calendar -->
-<img src="./github-metrics-isocalendar.svg" alt="Isometric Commit Calendar" width="100%" />
+<img src="https://raw.githubusercontent.com/sourabhkbeh/sourabhkbeh/metrics/github-metrics-isocalendar.svg" alt="Isometric Commit Calendar" width="100%" />
 </td>
 </tr>
 </table>

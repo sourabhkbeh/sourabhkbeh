@@ -19,6 +19,7 @@ jobs:
           filename: github-metrics.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: ${{ github.repository_owner }}
+          committer_branch: metrics
           template: classic
           base: header, activity, community, repositories, metadata
           plugin_languages: yes
@@ -33,6 +34,7 @@ jobs:
           filename: github-metrics-isocalendar.svg
           token: ${{ secrets.METRICS_TOKEN }}
           user: ${{ github.repository_owner }}
+          committer_branch: metrics
           template: classic
           base: ""
           plugin_isocalendar: yes
