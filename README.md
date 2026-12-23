@@ -6,7 +6,7 @@
 
 <br/>
 
-<img src="https://camo.githubusercontent.com/62cf3b1249cb16e770ea25bb3e7a12925f50065e8aa4bd0b26e805b2a10b7689/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966" width="420"/>
+<img src="https://miro.medium.com/max/1360/0*7Q3yvSIv_t0ioJ-Z.gif" width="420"/>
 
 <br/><br/>
 
@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sxrabx&label=VIEWS&color=2563EB&style=flat-square"/>
+<img src="https://komarev.com/ghpvc/?username=sourabhkbeh&label=VIEWS&color=2563EB&style=flat-square"/>
 
 <br/><br/>
 
@@ -44,8 +44,8 @@
 ## 🏆 GitHub Achievements & Trophies
 
 <div align="center">
-  <a href="https://github.com/sxrabx">
-    <img src="https://github-profile-trophy-nu.vercel.app/?username=sxrabx&theme=flat&no-frame=true&margin-w=4&row=1&column=7" alt="GitHub Trophies" />
+  <a href="https://github.com/sourabhkbeh">
+    <img src="https://github-profile-trophy-nu.vercel.app/?username=sourabhkbeh&theme=flat&no-frame=true&margin-w=4&row=1&column=7" alt="GitHub Trophies" />
   </a>
 </div>
 
@@ -114,21 +114,21 @@
   <tbody>
     <tr>
       <td>
-        <a href="https://github.com/sxrabx/ai-ngo-dashboard"><b>🏢 AI NGO Dashboard</b></a>
+        <a href="https://github.com/sourabhkbeh/ai-ngo-dashboard"><b>🏢 AI NGO Dashboard</b></a>
       </td>
       <td>AI-based NGO dashboard management system with intelligent analytics, multi-agent orchestration & RAG-powered semantic search</td>
       <td><img src="https://skillicons.dev/icons?i=python&theme=light" width="30"/></td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/sxrabx/Medinfo-Hospital-Management-and-AI-Triage-System"><b>🚑 MedInfo</b></a>
+        <a href="https://github.com/sourabhkbeh/Medinfo-Hospital-Management-and-AI-Triage-System"><b>🚑 MedInfo</b></a>
       </td>
       <td>Hospital management & AI-powered triage system — streamlines patient records, appointments & uses AI to analyze symptoms and prioritize cases</td>
       <td><img src="https://skillicons.dev/icons?i=ts&theme=light" width="30"/></td>
     </tr>
     <tr>
       <td>
-        <a href="https://github.com/sxrabx/iris_app"><b>🌸 Iris App</b></a>
+        <a href="https://github.com/sourabhkbeh/iris_app"><b>🌸 Iris App</b></a>
       </td>
       <td>Machine learning classification app built on the classic Iris dataset — clean ML pipeline with prediction capabilities</td>
       <td><img src="https://skillicons.dev/icons?i=python&theme=light" width="30"/></td>
@@ -139,7 +139,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://github.com/sxrabx?tab=repositories">
+  <a href="https://github.com/sourabhkbeh?tab=repositories">
     <img src="https://img.shields.io/badge/View%20All%20Repositories%20→-2563EB?style=for-the-badge&logoColor=white"/>
   </a>
 </div>
@@ -159,9 +159,9 @@
 ## 📊 GitHub Analytics
 
 <div align="center">
-<img height="180em" src="https://github-readme-stats.shion.dev/api?username=sxrabx&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true"/>
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sxrabx&theme=default&hide_border=true"/>
-<img height="180em" src="https://github-readme-stats.shion.dev/api/top-langs/?username=sxrabx&layout=compact&theme=default&hide_border=true&count_private=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=sourabhkbeh&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true"/>
+<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=sourabhkbeh&theme=default&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sourabhkbeh&layout=compact&theme=default&hide_border=true&count_private=true"/>
 </div>
 
 <br/>
@@ -172,7 +172,7 @@
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/sxrabx/sxrabx/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
+  <img src="https://raw.githubusercontent.com/sourabhkbeh/sourabhkbeh/output/github-contribution-grid-snake.svg" alt="Contribution Snake" />
 </div>
 
 ---
